@@ -21,8 +21,12 @@ removes its local data.
 
 ## iPhone, iPad and Apple Watch
 
-To request an invitation to the GATAS Connect TestFlight beta, contact us on
-[Discord](https://discord.com/invite/J6mXTcWndS).
+Join the GATAS Connect beta using the [public TestFlight link](https://testflight.apple.com/join/W2fBwwsR).
+If you [request a personal invitation on Discord](https://discord.com/invite/J6mXTcWndS),
+you may receive new builds before they become available through the public link.
+We may revoke the public link at any time and do not guarantee that it will
+remain valid.
+
 iOS 18 or later is required. The Watch companion requires watchOS 10 or later
 and the paired iPhone app. Internal iOS build records are not published here.
 
