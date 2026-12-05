@@ -27,6 +27,11 @@ you may receive new builds before they become available through the public link.
 We may revoke the public link at any time and do not guarantee that it will
 remain valid.
 
+Apple shares crash reports and beta usage information with the development team.
+Read [Apple's TestFlight privacy notice](https://www.apple.com/legal/privacy/data/en/test-flight/)
+for details on what is shared when you test the app. The
+[GATAS Connect privacy policy](docs/PRIVACY.md) explains how we handle your data.
+
 iOS 18 or later is required. The Watch companion requires watchOS 10 or later
 and the paired iPhone app. Internal iOS build records are not published here.
 
