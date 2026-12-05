@@ -1,6 +1,6 @@
 # GATAS Connect screenshots
 
-Last capture update: **01 November 2026** · **56 original screenshots**.
+Last capture update: **02 December 2026** · **56 original screenshots**.
 
 These are native simulator/emulator views using synthetic device, traffic, pressure and weather data. The weather report is illustrative.
 
@@ -28,7 +28,7 @@ iPhone 18 Pro simulator.
 
 ## iPad mini
 
-iPad mini (A17 Pro) simulator.
+iPad mini (A20 Pro) simulator.
 
 | Overview | Radar |
 | :---: | :---: |

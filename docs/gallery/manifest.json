@@ -15,60 +15,60 @@
           "id": "overview",
           "title": "Overview",
           "file": "images/iphone/overview.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "f0ddce29fb40141dfd9579ecf18b0174b497198a82f405c5835854c9ab50fcff",
+          "sha256": "9a3371942af4fcfa6eca66bff864cbd324109cfe60348d3dff91af4d997a779e",
           "featured": true
         },
         {
           "id": "radar",
           "title": "Radar",
           "file": "images/iphone/radar.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "9dd502184196b279f93d7433659727b11ba4a8259749c23dcb7155985225eec5",
+          "sha256": "c8f066ed6064867fca2e7290008c568db664b97e52709024c8aa305ef252692b",
           "featured": false
         },
         {
           "id": "radar-info",
           "title": "Radar info",
           "file": "images/iphone/radar-info.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "ccc41e49bd98096b436fd6889227973cb7f9bd6292a00723d92e3efba62b491d",
+          "sha256": "1080f7a9059af48a828fe989489294eb5290065c97cb95bc4dcb1dda16727f6c",
           "featured": false
         },
         {
           "id": "metar",
           "title": "METAR",
           "file": "images/iphone/metar.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "7b206d23cb742548e67ff643f22b28087fada71e0d7c8cbe8f01f97bf0479389",
+          "sha256": "3f0bf8ebd5c13d00c01db362454f3473e63aa9e2fdcba7cc9ffd12459ca21e3e",
           "featured": false
         },
         {
           "id": "settings",
           "title": "Settings",
           "file": "images/iphone/settings.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "ddddc387959861b1c52912be468ed8fcc4cd3f22eb6edb5811b9a5e811e2c8ea",
+          "sha256": "f2681c5176750ff08e3226cd2f169328d9a5f42642fd1addc6aca202cbebe9fa",
           "featured": false
         },
         {
           "id": "aircraft",
           "title": "Aircraft",
           "file": "images/iphone/aircraft.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "c7b4b9dd8a2b49efc7991fe2aae6a44546aa200aa36e73c3c3b372c7b591019c",
+          "sha256": "77e31deda3027dc6fc9e405a02e7ba5e867407cfd1652393063e9909aa9feaed",
           "featured": false
         },
         {
@@ -78,8 +78,8 @@
           "featured": false,
           "width": 1206,
           "height": 2622,
-          "sha256": "f604a4ddb81e9714d7c06393321c2f56b80ff38e5dd5b2af8b22e7c045ac17ee",
-          "captured": "2026-10-29"
+          "sha256": "a2e19ed187d5d31fedaecffa514c113b802f7913968eb0a1e9ac9d68e42a728e",
+          "captured": "2026-12-02"
         },
         {
           "id": "actions",
@@ -88,27 +88,27 @@
           "featured": false,
           "width": 1206,
           "height": 2622,
-          "sha256": "2c0f0e4e33198707defc73fd0c9d586eb9887cee90c546464875ab975f9638f3",
-          "captured": "2026-10-29"
+          "sha256": "5e23492d6601bf52b9b317a657bb418fe1a01888d1ae3c2afe540619a569c1dd",
+          "captured": "2026-12-02"
         },
         {
           "id": "details",
           "title": "Connection info",
           "file": "images/iphone/details.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "9d7e0349e6a54e3ec888d5a0a6ba4437931c3bf2ed25a5957b1f6f5b7c287bd3",
+          "sha256": "a4a19ef9333ce9d263f5dcfca792d7820b3d2834d594bf33ce032bfb59df2db3",
           "featured": false
         },
         {
           "id": "about",
           "title": "About",
           "file": "images/iphone/about.png",
-          "captured": "2026-11-01",
+          "captured": "2026-12-02",
           "width": 1206,
           "height": 2622,
-          "sha256": "e82653d4c33d4054b578a5ecf6d9ccf3f13b857c770955e73bc86bce742776ef",
+          "sha256": "ca4e299bb616c4dad0c2a6617cc0c8047ef1b89a15bbde67739a38c45ca848f3",
           "featured": false
         }
       ]
@@ -117,66 +117,66 @@
       "id": "ipad",
       "label": "iPad mini",
       "kind": "tablet",
-      "device": "iPad mini (A17 Pro) simulator",
+      "device": "iPad mini (A20 Pro) simulator",
       "screenshots": [
         {
           "id": "overview",
           "title": "Overview",
           "file": "images/ipad/overview.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "0526cb42653560d778cdedc9df518b2ff9941a70e713d0ee9b590d301ba27fd8",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "e4bc874d0559953ecebc866114fd9819b3c68b56e78cc14b0da4a330178879c3",
           "featured": false
         },
         {
           "id": "radar",
           "title": "Radar",
           "file": "images/ipad/radar.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "d730823f8e16f96bd88f6b17e1906a038af1d7417bebc7254dee568cabd7547b",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "bc333faa5de6839ab940c8a846f2b82c65e41cd6891f5039173c8d8328a3de44",
           "featured": false
         },
         {
           "id": "radar-info",
           "title": "Radar info",
           "file": "images/ipad/radar-info.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "c1618fb7a060107d1d700cd7828cdac7df6a37d781cd73b33a90de5d10f634ae",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "77067b77800c08d31d6dadcfcb83c1f2bbb22fef1c86032d2390df4f670c62a9",
           "featured": false
         },
         {
           "id": "metar",
           "title": "METAR",
           "file": "images/ipad/metar.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "9a90b416fb7eeeb4fc0d8a00e5f05f5a2d9ad149b22b0bb24ec4ab18c3cd5583",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "b12d59436aa3279a4184cc19bc4bae7a098433d527677d52d4ca1cad17fb968e",
           "featured": false
         },
         {
           "id": "settings",
           "title": "Settings",
           "file": "images/ipad/settings.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "d165367f5f2f2427cdff3ff6ad70508c181110dcfc4848732af4fdf7a85e2ed9",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "2e6e2ce110f58bb9f0d36fd2009758c65ad363634b9ca121a2d59293975204de",
           "featured": false
         },
         {
           "id": "aircraft",
           "title": "Aircraft",
           "file": "images/ipad/aircraft.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "9ac0cd1585b8e0755a8753f6617eb747d74dddb2cfc7790a93ecfb61073ec4a4",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "45af94e1419b642a9f374c165a1d05c301fbe83b573c8c775f7eb3f715318e33",
           "featured": false
         },
         {
@@ -184,49 +184,49 @@
           "title": "Wi-Fi mode",
           "file": "images/ipad/wifi.png",
           "featured": false,
-          "width": 1488,
-          "height": 2266,
-          "sha256": "557ed5eb3cc0af188a933970f92fe27c0f95d6de5637ca4797ac44abd7699e3e",
-          "captured": "2026-10-29"
+          "width": 1512,
+          "height": 2316,
+          "sha256": "93a51665b79552efab03f3cd07622d54259acf658a51b10c4061d475a3b41008",
+          "captured": "2026-12-02"
         },
         {
           "id": "actions",
           "title": "Device Actions",
           "file": "images/ipad/actions.png",
           "featured": false,
-          "width": 1488,
-          "height": 2266,
-          "sha256": "c30e89dba4209ff0fd45096c02b69d3f24d1b7d0bd3aa6207bac288173fd22a2",
-          "captured": "2026-10-29"
+          "width": 1512,
+          "height": 2316,
+          "sha256": "ffe9d4830fa46512bf87a69e6d9746f3eafb2de8be4ee88e735ac906a3251a92",
+          "captured": "2026-12-02"
         },
         {
           "id": "details",
           "title": "Connection info",
           "file": "images/ipad/details.png",
-          "captured": "2026-10-29",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "31a0a425f62c289250afac50310052751b5477d5f9793ded757593c0c2135a0c",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "b616bb3f740aa1ddeb8f57d8360d00f7fbed94f8c4c95293632e893e9489b0bb",
           "featured": false
         },
         {
           "id": "about",
           "title": "About",
           "file": "images/ipad/about.png",
-          "captured": "2026-11-01",
-          "width": 1488,
-          "height": 2266,
-          "sha256": "8cf363f40e35da7e6307f032185916b97f86284cbf43cec6273edc391f47add3",
+          "captured": "2026-12-02",
+          "width": 1512,
+          "height": 2316,
+          "sha256": "0d70f60ba6f8689b0009f96bfa942ec602d0cc3999949765fa1dd29c9a5ae8ca",
           "featured": false
         },
         {
           "id": "radar-landscape",
           "title": "Radar landscape",
           "file": "images/ipad/radar-landscape.png",
-          "captured": "2026-10-29",
-          "width": 2266,
-          "height": 1488,
-          "sha256": "7cc9c56b2d74f4db3877a707cf7871bb5be6baed04803a130269aaf1b166687d",
+          "captured": "2026-12-02",
+          "width": 2316,
+          "height": 1512,
+          "sha256": "8bc497c596e563c9ff51db4b45c333c7df52c4da3b97acf2430b56f54d145f1b",
           "featured": true
         }
       ]
@@ -244,100 +244,100 @@
           "id": "radar",
           "title": "Radar",
           "file": "images/ipad-13/radar.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "3783738db19d46472eb54381e2c3189e9155b3fe8dc4d54fb57cf3918f7503f0",
+          "sha256": "b74324d2cb54db6c14793c9cb54b3bb69dd1d4d61df54fbe18fe21ac7dd78995",
           "featured": false
         },
         {
           "id": "overview",
           "title": "Overview",
           "file": "images/ipad-13/overview.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "056aff6b6726429d78f1591d57d5d8471da449645e656e5682e6d3bd558027f7",
+          "sha256": "78aa71cd9ac516575f4d98458ffe7fa04ab8b162de833c93a92902628458656f",
           "featured": false
         },
         {
           "id": "metar",
           "title": "METAR",
           "file": "images/ipad-13/metar.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "9db178ca3cbfd053235e73255e1db382454ca43e1f32150a194f646d0ae1827f",
+          "sha256": "caebbcc42891ec55eff284ec8aba5d812742dfab31399778aea66a47821a698c",
           "featured": false
         },
         {
           "id": "aircraft",
           "title": "Aircraft",
           "file": "images/ipad-13/aircraft.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "ef9c41d6518d4e20653ec8217a68f788b53168221c851bbc1b4d5347184fdc8d",
+          "sha256": "be4f82d35dbc0ec7e685fdcd83071dfdf4fdde12aa538222fd3a74b0e742122d",
           "featured": false
         },
         {
           "id": "wifi",
           "title": "Wi-Fi mode",
           "file": "images/ipad-13/wifi.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "362de551ecf5b19978e6d08497cb656275a5f153c4ead7cef2d23626142fb6a5",
+          "sha256": "1cfcc68596685e91c7c52cdd39fc7c4bbc44a7c1577796acdcd7c754ff3d397f",
           "featured": false
         },
         {
           "id": "actions",
           "title": "Device Actions",
           "file": "images/ipad-13/actions.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "4bec661590ed172ae82202cce6bb3c5ee8491cbdac3c1fe2048b62501e571877",
+          "sha256": "d71a206850de13fb79c567e96c9c82a96f90e26c1aa6be32cf5752a6d604d26a",
           "featured": false
         },
         {
           "id": "details",
           "title": "Connection info",
           "file": "images/ipad-13/details.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "4cd585f3309099f11a013417ed017b0343163cccec73c2080f409efc1e3b802e",
+          "sha256": "e11fe0427f426f185fbdb09657d3ad2ccb750a644de73c4dbda2f508bbe6b486",
           "featured": false
         },
         {
           "id": "settings",
           "title": "Settings",
           "file": "images/ipad-13/settings.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "fd2430291a8199dbbc79fa4f9df6c25ed094d5c232813c73215448993ac5aafb",
+          "sha256": "c99a1d0f4f3e2942835cc6737088a529f1e1769a96efac96df530819c1338d2f",
           "featured": false
         },
         {
           "id": "radar-info",
           "title": "Radar info",
           "file": "images/ipad-13/radar-info.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2064,
           "height": 2752,
-          "sha256": "ed5ad871c9722c01e11fb9b7cb235ae434ecc9563a0c1ee606cc0239d2f8d448",
+          "sha256": "ecd284eb54cc47dc4281ecc7b0c6cc4cff66c6d8ed9ec0f25153d26e5ef109d9",
           "featured": false
         },
         {
           "id": "radar-landscape",
           "title": "Radar landscape",
           "file": "images/ipad-13/radar-landscape.jpg",
-          "captured": "2026-10-31",
+          "captured": "2026-12-02",
           "width": 2752,
           "height": 2064,
-          "sha256": "672b1f6d60fa7893ee01efbf0d8540069cd262e3f2196cff52917b40c46e16f9",
+          "sha256": "8954991675b0d03292f090954e42925f7470e10c9209b555eb7d449ffea1bcaf",
           "featured": true
         }
       ]
@@ -352,60 +352,60 @@
           "id": "overview",
           "title": "Overview",
           "file": "images/android-phone/overview.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "6adac2dabe3638f3b119768d6f1cd3bed516c38a8ceacb7d56f2a85a8940c0a1",
+          "sha256": "3af4106db27e310fc1b99f8071dafc760b5b7825de1dc9c79531ed3ef502fddc",
           "featured": true
         },
         {
           "id": "radar",
           "title": "Radar",
           "file": "images/android-phone/radar.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "0addf95a77534c349ec9cb7a83f68691afc100aadd30efe2e304759c49bfffce",
+          "sha256": "5a7cbdf943f19a25aabc8e40eec655769a90175382516c78999a018d4367a34d",
           "featured": false
         },
         {
           "id": "radar-info",
           "title": "Radar info",
           "file": "images/android-phone/radar-info.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "e0af05b13b382aae127e8cff3cecd6275e558f3085efa8dadf48d54a783c7f39",
+          "sha256": "e925b68c4afad555f17c431c79f3cdd5631330f9eb6b1577ab6cce01bd5c999c",
           "featured": false
         },
         {
           "id": "metar",
           "title": "METAR",
           "file": "images/android-phone/metar.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "9eddf3651be931ef6d1e9c6c2a830dc71fab62dd95287a8cd7067e160f9397f2",
+          "sha256": "bd2905abc6800b7113007242c7ff7eef26c5aca8b1c47c4f4bab10d8596db821",
           "featured": false
         },
         {
           "id": "settings",
           "title": "Settings",
           "file": "images/android-phone/settings.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "b4abe4315dd85d551a9637ef01d451797296a180e43f6ee7ff33f0b0893409d6",
+          "sha256": "89ad3363be8199ac9e685c4426298cbb3fdc4a6ee238a049800e12711cfe8a30",
           "featured": false
         },
         {
           "id": "aircraft",
           "title": "Aircraft",
           "file": "images/android-phone/aircraft.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "ce7e12009777a0b007ca3c11ea62f1318d687c011f307d563c676ee3aa4edb81",
+          "sha256": "42153f91bc5ed4aca39b999b59ab5cdc48fb9e65987582d51d6fd33bf21f9009",
           "featured": false
         },
         {
@@ -415,8 +415,8 @@
           "featured": false,
           "width": 1080,
           "height": 2400,
-          "sha256": "956f1a85e4752cd19a1e3b1dabc8bb01db1ca6bad89c95c8fc1dbf4322d6ed52",
-          "captured": "2026-10-29"
+          "sha256": "8f225e8247e2be95149e1f47a6a6b81cf079d3f2c84228344039a63d0016a030",
+          "captured": "2026-12-02"
         },
         {
           "id": "actions",
@@ -425,27 +425,27 @@
           "featured": false,
           "width": 1080,
           "height": 2400,
-          "sha256": "d7823721ca95fc024f84063932f1062adced2fb437cca23d9f35232b389ed2a3",
-          "captured": "2026-10-29"
+          "sha256": "c7c41ac30b2732bd488a3e173d32c58889e051c6f2c1b9a0aec0b0c7d7a061b0",
+          "captured": "2026-12-02"
         },
         {
           "id": "details",
           "title": "Connection info",
           "file": "images/android-phone/details.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "a5e95541a17ea5a734ed4f276823f1b7960ee063f6176a49e574defe7d733976",
+          "sha256": "c0f424b83917be0559db9bb0086d60cb910f24d96d82b5fcdb2b15aaeccf65ed",
           "featured": false
         },
         {
           "id": "about",
           "title": "About",
           "file": "images/android-phone/about.png",
-          "captured": "2026-11-01",
+          "captured": "2026-12-02",
           "width": 1080,
           "height": 2400,
-          "sha256": "250d9cb0bbfea64f570f05966cc0788b35f98ac3dffd63aec251d256c2065b40",
+          "sha256": "9a1786d3eb06008c8cc92d3eb6491ad50f032b4ea3bc2c342b3f17185ffaa84e",
           "featured": false
         }
       ]
@@ -460,60 +460,60 @@
           "id": "overview",
           "title": "Overview",
           "file": "images/android-tablet/overview.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "dc4b003186c2077761ba0ac490771fe89a8436bd8fdca75e79e1554778e97153",
+          "sha256": "c7e3ba5aa14dfa3dea9ca86287e59a47c9ea13b13ba52ea2db70db992a943cbc",
           "featured": false
         },
         {
           "id": "radar",
           "title": "Radar",
           "file": "images/android-tablet/radar.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "c58d94426f426cbde15863b958b6c8953f2062c3fda19223512e7d1ae41b8382",
+          "sha256": "41c8ac35d9bb27dac7da332e2dc68f4f98a0b5fe28223ad8b4b343077e931d08",
           "featured": false
         },
         {
           "id": "radar-info",
           "title": "Radar info",
           "file": "images/android-tablet/radar-info.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "0b8430a50c31e622081a2f70a624866013fbf824324d7f90d6335c0d08e76ae3",
+          "sha256": "d08bd8f62d9d5dc98c188550c4f741b6de66ab4087edf5a86a46d05bfd385e70",
           "featured": false
         },
         {
           "id": "metar",
           "title": "METAR",
           "file": "images/android-tablet/metar.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "4a11d8468ef0aedc2b1213ce73432605a5e0fbe65e14891e02eb8473cd83b634",
+          "sha256": "81df543bd68f6caccd86c0fc114e616b0b746f6a42b9af1d70efb08055039bee",
           "featured": false
         },
         {
           "id": "settings",
           "title": "Settings",
           "file": "images/android-tablet/settings.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "46802326314ba51c1055809b1791b3607e91ee33c66a5a84cf53c40f938e8bb3",
+          "sha256": "00913fb7535dc24863361c9cfa32c45af4173ec44e572f4d99fd8edcbbb7dd7a",
           "featured": false
         },
         {
           "id": "aircraft",
           "title": "Aircraft",
           "file": "images/android-tablet/aircraft.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "13889a07ed354ad87831ebbbc65b6d5854a40e9a98b916bd08c3aaabb12f4e08",
+          "sha256": "13e222470bbc98bb54f382d82e3bc71f3e1830dfdce1bac87cf1a74951afa361",
           "featured": false
         },
         {
@@ -523,8 +523,8 @@
           "featured": false,
           "width": 1600,
           "height": 2560,
-          "sha256": "ed231905c2f739831e191ab0daca7c614eae7f44b6ee687af576730e574f4a78",
-          "captured": "2026-10-29"
+          "sha256": "253c71893813da4604f91694b1ff0f788249a5119ebd7bbd48ca1a8e45c46385",
+          "captured": "2026-12-02"
         },
         {
           "id": "actions",
@@ -533,37 +533,37 @@
           "featured": false,
           "width": 1600,
           "height": 2560,
-          "sha256": "84b82ad93e0010dde2aadbea61d24a471498ce22fc6ab59afad8a35cc4076183",
-          "captured": "2026-10-29"
+          "sha256": "53143af3dcc259b7bc788ecd7aaae911023d55063977558d68eb6aac3736449a",
+          "captured": "2026-12-02"
         },
         {
           "id": "details",
           "title": "Connection info",
           "file": "images/android-tablet/details.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "0d95e47eb0d07db6ecf5f9c0730bd2b39960f7429b94d11ccc740e92214f9652",
+          "sha256": "cf0e41b84293fc294e478d6d32bf56a64220b3038afdae77bf976e00f7098793",
           "featured": false
         },
         {
           "id": "about",
           "title": "About",
           "file": "images/android-tablet/about.png",
-          "captured": "2026-11-01",
+          "captured": "2026-12-02",
           "width": 1600,
           "height": 2560,
-          "sha256": "3394b99cfc41082bb1c9292634e08c9b1e96a5850f8f746242ae270f9c21a58b",
+          "sha256": "d6d9f2379b773d61efa891a6499a0b4f6de55ac3cb2fc90288d5c028d4e9dcc9",
           "featured": false
         },
         {
           "id": "radar-landscape",
           "title": "Radar landscape",
           "file": "images/android-tablet/radar-landscape.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 2560,
           "height": 1600,
-          "sha256": "b24fa8a26d5d34811f7096cb3b4f97a5789500d6fe4d4fbf034fcd25b75d42a2",
+          "sha256": "3a9206fe3575ff4e083c3efdac806ef497ca52a811d37563cc63a2d2973cec26",
           "featured": true
         }
       ]
@@ -578,40 +578,40 @@
           "id": "dashboard",
           "title": "Overview",
           "file": "images/watch/dashboard.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 416,
           "height": 496,
-          "sha256": "f8fc1ebb6163c2df3acbca238e17bdcb485866299aed45b8a80225332644b21d",
+          "sha256": "554bc18b33b331367fef4fe6beb2f99517d7cfd5d624fed223780f3ae376de8f",
           "featured": true
         },
         {
           "id": "aircraft",
           "title": "Aircraft",
           "file": "images/watch/aircraft.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 416,
           "height": 496,
-          "sha256": "9c55685320e72fc08e3eb14c9add0ae08668d568344ced8ddf269a5bb64a5862",
+          "sha256": "c69035f22ed534ddaa974bea0d5106fd4746b2e18283897fb4b5d0dd4208f9cc",
           "featured": false
         },
         {
           "id": "settings",
           "title": "Settings",
           "file": "images/watch/settings.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 416,
           "height": 496,
-          "sha256": "8683caaccc2d697992496be9dcad61f5b39aac168df65d16dbd178c5a5e1eacd",
+          "sha256": "a64a76d9171e3b56e87130341f329a4cf121af76353e26acb38348954fdebb3b",
           "featured": false
         },
         {
           "id": "diagnostics",
           "title": "Diagnostics",
           "file": "images/watch/diagnostics.png",
-          "captured": "2026-10-29",
+          "captured": "2026-12-02",
           "width": 416,
           "height": 496,
-          "sha256": "f144a1c493a0953e77abc4afb5c3822127ddae644d3a2f510d93e4b98226e507",
+          "sha256": "b4dbe0de6148fbd86b6ec7d6e3a1bddb36c88581e77f3df4e2c7bdfcc62846be",
           "featured": false
         }
       ]
